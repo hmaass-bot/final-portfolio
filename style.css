@@ -1,0 +1,23 @@
+/* =========================================
+   HANNAH MAASS PORTFOLIO
+   CSS by Hannah Maass
+   ========================================= */
+
+
+/* 1. COLOR PALETTE */
+
+:root {
+    --mustard-yellow: #ffc926;
+    --cream: #f3e8cc;
+    --dark-orange: #f96015;
+    --tomato-red: #d52518;
+    --forest-green: #18542a;
+    --kiwi-green: #9abc05;
+
+    --dark-text: #252820;
+    --light-text: #fffdf5;
+
+    --heading-font: Georgia, "Times New Roman", serif;
+    --body-font: Arial, Helvetica, sans-serif;
+}
+
